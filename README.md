@@ -275,7 +275,7 @@ This is the **core mathematical step in Gaussian splatting rendering**:
 
 ---
 
-# Final Summary (Interview-Level Insight)
+# Final Summary 
 
 * **NeRF**:
 
